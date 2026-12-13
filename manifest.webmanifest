@@ -1,7 +1,7 @@
 {
   "name": "StuDy — Test Series",
   "short_name": "StuDy",
-  "description": "Subject tests, full mocks and notes for UPSC, RPSC and SSC aspirants.",
+  "description": "Mock tests and PYQ papers for RPSC RAS, RPSC 2nd Grade Teacher, RRB Station Master, CUET and Monthly Current Affairs.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
