@@ -2,7 +2,7 @@
    The OneSignal worker code is merged into this worker (importScripts at
    the top) so ONE service worker serves both offline caching and push. */
 try{ importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js"); }catch(e){}
-const CACHE = "study-v2-144";
+const CACHE = "study-v2-145";
 const CORE = ["./", "./index.html", "./questions.js", "./questions4.js", "./questions5.js", "./questions6.js", "./questions7.js", "./questions8.js", "./questions9.js", "./bank-ca.js", "./specialset.js", "./manifest.webmanifest"];
 /* Activate fast (2026-12-14): installation must not wait for the ~10MB
    question-bank precache — that delayed the install prompt on phones.
